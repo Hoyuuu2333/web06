@@ -1,0 +1,632 @@
+in<!DOCTYPE html>
+<html lang="zh-Hang-TW">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>第06組-文化資產鏈結城市觀光以活化鳳山歷史城區網站之探究</title>
+
+    <!-- MDB icon -->
+    <link rel="icon" href="img/mdb-favicon.ico" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <!-- Google Fonts Roboto -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" />
+    <!-- MDB ESSENTIAL -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <!-- MDB PLUGINS -->
+    <link rel="stylesheet" href="plugins/css/all.min.css" />
+
+    <!-- Custom styles -->
+    <style>
+
+        @import url("https://fonts.googleapis.com/earlyaccess/cwtexfangsong.css");
+
+        #introCarousel,
+        .carousel-inner,
+        .carousel-item,
+        .carousel-item.active {
+        height: 100vh;
+        }
+
+        .carousel-item:nth-child(1) {
+        background-image: url(./img/FotoJet-3.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        }
+
+        .carousel-item:nth-child(2) {
+        background-image: url(./img/1622695166-bd1c5190e2ed2fb0fc375b44d176e339.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        }
+
+        .carousel-item:nth-child(3) {
+        background-image: url(./img/smvhs.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        }
+
+        /* Height for devices larger than 576px */
+        @media (min-width: 992px) {
+        #introCarousel {
+            margin-top: -58.59px;
+        }
+        }
+
+        .navbar .nav-link {
+        color: #fff !important;
+        }
+
+
+
+
+
+
+
+        body{
+            font-family: 'cwTeXFangSong', serif;
+            font-size: 20px;
+        }
+
+        .chip{
+            font-size: 18px;
+        }
+
+
+        .text-justify{
+            text-align: justify;
+        }
+
+    </style>
+
+
+
+
+
+    </head>
+
+
+
+
+        <body>
+
+
+
+
+
+
+
+
+                <!-- Navbar -->
+                <nav class="navbar navbar-expand-lg navbar-dark d-none d-lg-block" style="z-index: 2000;">
+                    <div class="container-fluid">
+                        <!-- Navbar brand -->
+                        <a class="navbar-brand nav-link" target="_blank" href="https://mdbootstrap.com/docs/standard/">
+                        </a>
+                        <button class="navbar-toggler" type="button" data-mdb-toggle="collapse" data-mdb-target="#navbarExample01"
+                            aria-controls="navbarExample01" aria-expanded="false" aria-label="Toggle navigation">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarExample01">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item active">
+                                    <a class="nav-link" aria-current="page"
+                                        href="./index.html"><i
+                                            class="fa-solid fa-house" style="color: #e3dede;"></i> 首頁</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="./food.html" target="_blank"><i
+                                            class="fa-solid fa-utensils" style="color: #fafafa;"></i> 特色美食</a>
+
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="./hot.html" target="_blank"><i
+                                            class="fa-solid fa-fire"></i> 本月熱門景點</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="./gift.html" target="_blank"><i class="fa-solid fa-gift"
+                                            style="color: #f4f5f5;"></i> 特色伴手禮</a>
+                                </li>
+                            </ul>
+
+                            <ul class="navbar-nav list-inline">
+                                <!-- Icons -->
+
+
+                                <li class="nav-item">
+                                    <a class="nav-link"
+                                        href="https://fontawesome.com/v6/icons/user?f=classic&s=solid&sz=lg&pc=%23e5e8eb&sc=%23e5e8eb">
+                                        <i class="fa-solid fa-user fa-lg" style="color: #e5e8eb;"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                <!-- Navbar -->
+
+
+                        <!-- 頁數 -->
+                    <div id="introCarousel" class="carousel slide carousel-fade shadow-2-strong" data-mdb-ride="carousel"
+                            data-mdb-carousel-init data-mdb-carousel-initialized="true">
+                        <ol class="carousel-indicators ">
+                            <li data-mdb-target="#introCarousel" data-mdb-slide-to="0" class="active"></li>
+                            <li data-mdb-target="#introCarousel" data-mdb-slide-to="1"></li>
+                            <li data-mdb-target="#introCarousel" data-mdb-slide-to="2"></li>
+                        </ol>
+
+                        <!-- 大片 -->
+                        <div class="carousel-inner">
+                            <!-- Single item -->
+                            <div class="carousel-item active">
+                                <div class="mask" style="background-color: rgba(0, 0, 0, 0.268);">
+                                    <!-- <div class="d-flex justify-content-end align-items-end h-100 pb-5 pe-5">
+                                        <div class="text-white text-end">
+                                            <h1 class="mb-3">文化資產鏈結城市觀光以活化鳳山歷史城區網站之探究</h1>
+                                            <h3 class="mb-4">組員:陳品璇、陳杏宜、許瑜瑄</h3>
+                                        </div>
+                                    </div> -->
+
+                                    <div class="d-flex justify-content-center align-items-end h-100 pb-5">
+                                        <div class="text-white text-center">
+                                            <h1 class="mb-3">文化資產鏈結城市觀光以活化鳳山歷史城區網站之探究</h1>
+                                            <h3 class="mb-4">組員:陳品璇、陳杏宜、許瑜瑄</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Single item -->
+                            <div class="carousel-item">
+                                <div class="mask" style="background-color: rgba(0, 0, 0, 0.3);">
+                                    <div class="d-flex justify-content-center align-items-center h-100">
+                                        <div class="text-white text-center">
+                                            <h2></h2>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Single item -->
+                            <div class="carousel-item">
+                                <div class="d-flex justify-content-center align-items-center h-100">
+                                    <div class="text-white text-center">
+                                        <h2></h2>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    <!-- 大片 -->
+
+                    <!-- Controls -->
+                    <a class="carousel-control-prev" href="#introCarousel" role="button" data-mdb-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#introCarousel" role="button" data-mdb-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
+                    <!-- Carousel wrapper -->
+
+
+
+
+
+
+
+
+
+
+
+            <div class="container my-4 py-4"></div>
+                <!-- 文化資產 -->
+                <div class="row g-0">
+
+                    <div class="col-lg-6 col-xl-5">
+                        <img src="./img/20240712195420-4d2e8516.jpg" alt="Author" class="w-100 rounded-t-2-5 rounded-tr-lg-0 rounded-bl-lg-2-5">
+                    </div>
+
+                    <div class="col-lg-6 col-xl-7">
+                        <div class="card-body px-md-5">
+                        <p class="display-4 mb-5" style="color: #242424">特色美食</p>
+                        <h4><p class="lh-lg text-justify">
+                        特色美食，指的是具有歷史、文化及地域價值，並經由口耳相傳或特定認可的地方性飲食，它承載著地域的食材特色、烹飪技法及人民的生活智慧。這些美食不僅是當地人日常生活的一部分，也是區域文化的象徵，傳遞著地方的歷史與情感。
+                            </p>
+                        </h4>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+
+            <!-- 卡片 -->
+            <div class="container">
+                <h1 class="text-center mb-5">- 美食介紹 -</h1> <!--熱門景點  ------------->
+
+
+
+
+
+
+
+
+
+
+                <div class="row">
+
+                    <div class="col-sm-3">
+                                <div class="container">
+                                    <section class="mx-auto my-5" style="max-width: 23rem;">
+                <div class="card">
+                <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                    <img src="./img/three.png" class="img-fluid" />
+                    <a href="#!">
+                    <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                    </a>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title font-weight-bold"><a>三輪的店</a></h3>
+                    <ul class="list-unstyled list-inline mb-0">
+                    </ul>
+                    <p class="mb-2">鳳山區八德路296巷25號</p>
+                    <p class="card-text text-justify">
+                    用餐的時候也感受到老闆一家人「傳承」美食的用心，堅持不加防腐劑、使用新鮮食材製作。
+                    </p>
+                    <hr class="my-4" />
+                    <li class="list-inline-item me-0">
+                        <div class="chip bg-secondary text-white me-0">#黑輪攤</div>
+                    </li>
+                    <li class="list-inline-item me-0">
+                        <div class="chip bg-secondary text-white me-0">#小吃</div>
+                    </li>
+                </div>
+                </div>
+
+                                </section>
+                            </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="container">
+            <section class="mx-auto my-5" style="max-width: 23rem;">
+                <div class="card">
+                <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                    <img src="./img/lee.png" class="img-fluid" />
+                    <a href="#!">
+                    <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                    </a>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title font-weight-bold"><a>李家肉圓</a></h3>
+                    <p class="mb-2">鳳山區瑞興路64號</p>
+                    <p class="card-text text-justify">
+                    傳承二代「李家肉圓」創立至今超過50年歷史，店家採用新鮮後腿豬肉內餡，且肉餡都有事先調味醃製過。
+                    </p>
+                    <hr class="my-4" />
+                    <li class="list-inline-item me-0">
+                    <div class="chip bg-secondary text-white me-0">#小吃</div>
+                    </li>
+                    <li class="list-inline-item me-0">
+                    <div class="chip bg-secondary text-white me-0">#6元肉圓</div>
+                    </li>
+                </div>
+                </div>
+
+            </section>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="container">
+            <section class="mx-auto my-5" style="max-width: 23rem;">
+                <div class="card">
+                <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                    <img src="./img/ice.jpg" class="img-fluid" />
+                    <a href="#!">
+                    <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                    </a>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title font-weight-bold"><a>良品冰室</a></h3>
+                    <p class="mb-2">鳳山區中山路249號</p>
+                    <p class="card-text text-justify">
+                    『良品冰室』主打使用嚴選食材、用心熬煮，手作配料與剉冰客製炒糖，不使用人工香料。
+                    </p>
+                    <hr class="my-4" />
+                    <li class="list-inline-item me-0">
+                        <div class="chip bg-secondary text-white me-0">#冰淇淋</div>
+                    </li>
+                    <li class="list-inline-item me-0">
+                        <div class="chip bg-secondary text-white me-0">#芋頭</div>
+                    </li>
+                </div>
+                </div>
+            </section>
+                    </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div   div class="container">
+            <section class="mx-auto my-5" style="max-width: 23rem;">
+
+                <div class="card">
+                <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                    <img src="./img/rice.png" class="img-fluid" />
+                    <a href="#!">
+                    <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                    </a>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title font-weight-bold"><a></a>一品味嚴選海鮮粥</h3>
+                    <p class="mb-2">鳳山區維新路30號</p>
+                    <p class="card-text text-justify">
+                    店家每天清晨魚市場挑選新鮮食材，以及用新鮮蔬果＋雞骨＋魚骨用心與費時熬煮的天然湯頭。
+                    </p>
+                    <hr class="my-4" />
+                    <li class="list-inline-item me-0">
+                        <div class="chip bg-secondary text-white me-0">#海鮮</div>
+                    </li>
+                    <li class="list-inline-item me-0">
+                        <div class="chip bg-secondary text-white me-0">#鍋燒麵</div>
+                    </li>
+                </div>
+                </div>
+            </section>
+                        </div>
+                    </div>
+
+
+
+                    <div class="col-sm-3">
+                        <div class="container">
+                            <section class="mx-auto my-5" style="max-width: 23rem;">
+
+                                <div class="card">
+                                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                                        <img src="./img/noodle.png" class="img-fluid" />
+                                        <a href="#!">
+                                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                                        </a>
+                                    </div>
+                                    <div class="card-body">
+                                        <h3 class="card-title font-weight-bold"><a>鳳邑麵線</a></h3>
+                                        <p class="mb-2">鳳山區安寧街2巷8號後院</p>
+                                        <p class="card-text text-justify">
+                                            由於美味口感備受好評，第二代老板蔡逸群正式將它取名為「鳳邑麵線」，而鳳山區的古名也叫鳳邑。
+
+</p>
+                                        <hr class="my-4" />
+                                        <li class="list-inline-item me-0">
+                                            <div class="chip bg-secondary text-white me-0">#麵線糊</div>
+                                        </li>
+                                        <li class="list-inline-item me-0">
+                                            <div class="chip bg-secondary text-white me-0">#四神湯</div>
+                                        </li>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="container">
+                            <section class="mx-auto my-5" style="max-width: 23rem;">
+
+                                <div class="card">
+                                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                                        <img src="./img/duck rice.jpg" class="img-fluid" />
+                                        <a href="#!">
+                                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                                        </a>
+                                    </div>
+                                    <div class="card-body">
+                                        <h3 class="card-title font-weight-bold"><a>鴨香寶鴨肉飯麵</a></h3>
+                                        <p class="mb-2">鳳山區崗山北街202號</p>
+                                        <p class="card-text text-justify">
+                                            高雄鳳山美食『鴨香寶』是一間鳳山知名的鴨肉小吃專賣店！各式的鴨肉麵食、小菜與湯品等應有盡有！
+                                        </p>
+                                        <hr class="my-4" />
+                                        <li class="list-inline-item me-0">
+                                            <div class="chip bg-secondary text-white me-0">#下水冬粉</div>
+                                        </li>
+                                        <li class="list-inline-item me-0">
+                                            <div class="chip bg-secondary text-white me-0">#鴨肉飯</div>
+                                        </li>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="container">
+                            <section class="mx-auto my-5" style="max-width: 23rem;">
+
+                                <div class="card">
+                                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                                        <img src="./img/rice cake.jpg" class="img-fluid" />
+                                        <a href="#!">
+                                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                                        </a>
+                                    </div>
+                                    <div class="card-body">
+                                        <h3 class="card-title font-weight-bold"><a></a>老牌鳳城米糕</h3>
+                                        <p class="mb-2">鳳山區安寧街121號</p>
+                                        <p class="card-text text-justify">
+                                            台南傳統米糕特色是把糯米蒸熟後，淋上肉燥鋪上魚鬆和醃製小黃瓜。這間就是屬於台南傳統米糕
+                                        </p>
+                                        <hr class="my-4" />
+                                        <li class="list-inline-item me-0">
+                                            <div class="chip bg-secondary text-white me-0">#傳統米糕</div>
+                                        </li>
+                                        <li class="list-inline-item me-0">
+                                            <div class="chip bg-secondary text-white me-0">#肉羹</div>
+                                        </li>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="container">
+                            <section class="mx-auto my-5" style="max-width: 23rem;">
+
+                                <div class="card">
+                                    <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
+                                        <img src="./img/salt noodle.jpg" class="img-fluid" />
+                                        <a href="#!">
+                                            <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+                                        </a>
+                                    </div>
+                                    <div class="card-body">
+                                        <h3 class="card-title font-weight-bold"><a></a>鳳山鹹米苔目</h3>
+                                        <p class="mb-2">鳳山區維新路10號</p>
+                                        <p class="card-text text-justify">
+                                            肉燥和油蔥是米苔目的靈魂味道，為米苔目增添鹹香四溢的滋味而米苔目的Q彈口感更是讓人一口接一口。
+                                        </p>
+                                        <hr class="my-4" />
+                                        <li class="list-inline-item me-0">
+                                            <div class="chip bg-secondary text-white me-0 ">#肉燥油蔥</div>
+                                        </li>
+                                        <li class="list-inline-item me-0">
+                                            <div class="chip bg-secondary text-white me-0">#Q彈口感</div>
+                                        </li>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+
+
+
+                </div><!-- row -->
+            </div><!-- container -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- === footer ============================================================= -->
+            <!-- Remove the container if you want to extend the Footer to full width. -->
+                <div class="justify-content-between">
+        <!-- Footer -->
+            <footer class="text-center text-lg-start text-white" style="background-color: #929fba">
+                <!-- Grid container -->
+                <div class="container-fluid p-4 pb-0">
+                    <!-- Section: Links -->
+                    <section class="">
+                        <!--Grid row-->
+                        <div class="row">
+                            <!-- Grid column -->
+                            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                                <h4 class="text-uppercase mb-4 font-weight-bold">
+                                    認識鳳山
+                                </h4>
+                                <p>
+                                    鳳山區，舊稱「埤頭」、「陂頭」，西側緊鄰高雄市區，為原高雄縣縣治、高雄市政府鳳山行政中心、高雄市議會所在地。為高雄市人口最多的行政區，也是南臺灣地區人口最多的三級行政區。
+                                </p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <hr class="w-100 clearfix d-md-none" />
+
+                            <!-- Grid column -->
+                            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                                <h4 class="text-uppercase mb-4 font-weight-bold">導覽指南</h4>
+                                <p>
+                                    <a class="text-white">玩樂情報</a>
+                                </p>
+                                <p>
+                                    <a class="text-white">特色美食</a>
+                                </p>
+                                <p>
+                                    <a class="text-white">本月熱門景點</a>
+                                </p>
+                                <p>
+                                    <a class="text-white">夜市逛起來</a>
+                                </p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <hr class="w-100 clearfix d-md-none" />
+
+                            <!-- Grid column -->
+                            <hr class="w-100 clearfix d-md-none" />
+
+                            <!-- Grid column -->
+                            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                                <h4 class="text-uppercase mb-4 font-weight-bold">聯絡我們</h4>
+                                <p><i class="fas fa-home mr-3"></i> 高雄市左營區裕誠路1102號</p>
+                                <p><i class="fas fa-phone mr-3"></i> 07-552-5887</p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <!-- Grid column -->
+                            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                                <h4 class="text-uppercase mb-4 font-weight-bold">追蹤我們</h4>
+
+                                <!-- Facebook -->
+                                <a class="btn btn-primary btn-floating m-1" style="background-color: #3b5998" href="#!"
+                                    role="button"><i class="fab fa-facebook-f"></i></a>
+
+                                <!-- Instagram -->
+                                <a class="btn btn-primary btn-floating m-1" style="background-color: #ac2bac" href="#!"
+                                    role="button"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <!--Grid row-->
+                    </section>
+                    <!-- Section: Links -->
+                </div>
+                <!-- Grid container -->
+
+                <!-- Copyright -->
+                <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2)">
+                    Copyright © 2024-2025 陳品璇 陳杏宜 許瑜瑄. All rights reserved.
+                </div>
+                <!-- Copyright -->
+            </footer>
+        <!-- Footer -->
+                </div>
+            <!-- End of .container -->
+        </body>
+
+
+
+
+    <!-- MDB ESSENTIAL -->
+    <script type="text/javascript" src="js/mdb.umd.min.js"></script>
+    <!-- MDB PLUGINS -->
+    <script type="text/javascript" src="plugins/js/all.min.js"></script>
+
+    <!-- Custom scripts -->
+    <script type="text/javascript">
+
+    </script>
+</html>
